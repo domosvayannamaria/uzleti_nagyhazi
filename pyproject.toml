@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ketkerulet-bi"
+version = "0.3.0"
+description = "ZöldOtthon BI – lakásárak, levegőminőség és zöldfelület Budapest XIX. és XX. kerületében"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "duckdb>=1.1,<2",
+  "numpy>=1.26",
+  "pandas>=2.2,<3",
+  "plotly>=5.24,<7",
+  "python-dotenv>=1.0,<2",
+  "redis>=5.1,<7",
+  "requests>=2.32,<3",
+  "streamlit>=1.67,<2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3,<9", "pytest-cov>=6,<8", "ruff>=0.8,<1"]
+
+[project.scripts]
+ketkerulet = "greenestate.cli:main"
+greenestate = "greenestate.cli:main"
+greenestate-demo = "greenestate.demo:main"
+greenestate-extract-real-estate = "greenestate.jobs.extract_real_estate:main"
+greenestate-extract-openaq = "greenestate.jobs.extract_openaq:main"
+greenestate-transform = "greenestate.jobs.transform:main"
+greenestate-load = "greenestate.jobs.load:main"
+greenestate-cache = "greenestate.jobs.cache:main"
+greenestate-analyze = "greenestate.analysis:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/greenestate"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

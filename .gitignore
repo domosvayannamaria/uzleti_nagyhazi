@@ -1,0 +1,20 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+*.egg-info/
+
+# A bemenetek (data/input, data/demo) verziózottak; a generált rétegek nem.
+data/raw/
+data/staging/
+data/curated/
+data/cache/
+data/quality/
+data/warehouse.duckdb
+data/warehouse.metadata.json
+data/pipeline_status.json

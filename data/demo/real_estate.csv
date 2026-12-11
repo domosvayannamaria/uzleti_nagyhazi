@@ -1,0 +1,97 @@
+listing_id,district_id,district_name,listed_date,transaction_type,property_type,condition,room_count,area_sqm,price_huf,price_per_sqm,latitude,longitude,source_name,is_demo,is_modelled,generated_at
+DEMO-00001,19,XIX. kerület,2024-01-15,sale,lakás,jó,3.0,82.0,63666440,776420,47.443513,19.145503,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00002,19,XIX. kerület,2024-01-15,rent,lakás,jó,3.5,51.9,190525,3671,47.450216,19.139887,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00003,19,XIX. kerület,2024-01-15,sale,családi ház,felújítandó,5.5,111.8,62801749,561733,47.450365,19.146271,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00004,19,XIX. kerület,2024-01-15,rent,családi ház,felújítandó,4.5,176.9,495674,2802,47.45174,19.153425,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00005,19,XIX. kerület,2024-01-15,sale,sorház,új építésű,3.5,82.5,73154482,886721,47.4429,19.153688,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00006,19,XIX. kerület,2024-01-15,rent,sorház,új építésű,4.0,85.8,321493,3747,47.444024,19.140033,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00007,19,XIX. kerület,2024-01-15,sale,garzon,jó,1.0,35.0,31252760,892936,47.446284,19.143105,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00008,19,XIX. kerület,2024-01-15,rent,garzon,jó,1.0,32.6,129748,3980,47.442058,19.145892,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00009,19,XIX. kerület,2024-02-15,sale,lakás,felújítandó,3.0,57.7,37316148,646727,47.444366,19.141841,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00010,19,XIX. kerület,2024-02-15,rent,lakás,felújítandó,3.5,73.7,229133,3109,47.447104,19.146388,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00011,19,XIX. kerület,2024-02-15,sale,családi ház,új építésű,4.5,179.1,158435084,884618,47.449477,19.13617,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00012,19,XIX. kerület,2024-02-15,rent,családi ház,új építésű,5.0,155.8,645479,4143,47.443215,19.143998,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00013,19,XIX. kerület,2024-02-15,sale,sorház,jó,4.0,113.4,78581324,692957,47.447807,19.141675,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00014,19,XIX. kerület,2024-02-15,rent,sorház,jó,3.5,127.4,424242,3330,47.452208,19.148199,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00015,19,XIX. kerület,2024-02-15,sale,garzon,felújítandó,1.0,31.7,21699189,684517,47.447427,19.14565,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00016,19,XIX. kerület,2024-02-15,rent,garzon,felújítandó,1.0,36.9,127711,3461,47.446713,19.13645,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00017,19,XIX. kerület,2024-03-15,sale,lakás,új építésű,3.5,65.2,67246498,1031388,47.449043,19.137198,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00018,19,XIX. kerület,2024-03-15,rent,lakás,új építésű,2.5,49.5,229136,4629,47.444373,19.140342,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00019,19,XIX. kerület,2024-03-15,sale,családi ház,jó,5.0,141.3,103991713,735964,47.442895,19.146441,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00020,19,XIX. kerület,2024-03-15,rent,családi ház,jó,4.5,139.6,461797,3308,47.45013,19.146781,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00021,19,XIX. kerület,2024-03-15,sale,sorház,felújítandó,4.0,123.1,70628502,573749,47.450635,19.150337,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00022,19,XIX. kerület,2024-03-15,rent,sorház,felújítandó,4.5,137.1,336169,2452,47.456816,19.137154,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00023,19,XIX. kerület,2024-03-15,sale,garzon,új építésű,1.5,26.8,28218980,1052947,47.451679,19.140046,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00024,19,XIX. kerület,2024-03-15,rent,garzon,új építésű,1.5,42.5,234302,5513,47.453568,19.145756,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00025,19,XIX. kerület,2024-04-15,sale,lakás,jó,2.5,61.4,50547182,823244,47.44302,19.139029,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00026,19,XIX. kerület,2024-04-15,rent,lakás,jó,3.5,82.5,311932,3781,47.455962,19.139339,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00027,19,XIX. kerület,2024-04-15,sale,családi ház,felújítandó,4.5,171.5,100978686,588797,47.453595,19.141096,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00028,19,XIX. kerület,2024-04-15,rent,családi ház,felújítandó,5.5,172.2,503341,2923,47.445648,19.144165,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00029,19,XIX. kerület,2024-04-15,sale,sorház,új építésű,4.5,115.2,104465779,906821,47.445388,19.139192,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00030,19,XIX. kerület,2024-04-15,rent,sorház,új építésű,4.5,124.6,512604,4114,47.445724,19.142212,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00031,19,XIX. kerület,2024-04-15,sale,garzon,jó,1.0,26.0,22811100,877350,47.445274,19.149623,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00032,19,XIX. kerület,2024-04-15,rent,garzon,jó,1.5,30.5,127246,4172,47.450535,19.146761,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00033,19,XIX. kerület,2024-05-15,sale,lakás,felújítandó,3.0,64.7,43097899,666119,47.456587,19.149942,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00034,19,XIX. kerület,2024-05-15,rent,lakás,felújítandó,3.5,52.9,163567,3092,47.45541,19.139915,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00035,19,XIX. kerület,2024-05-15,sale,családi ház,új építésű,4.5,151.9,132248697,870630,47.447369,19.14677,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00036,19,XIX. kerület,2024-05-15,rent,családi ház,új építésű,4.5,112.5,510750,4540,47.455247,19.137183,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00037,19,XIX. kerület,2024-05-15,sale,sorház,jó,3.5,109.1,73940343,677730,47.456687,19.139922,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00038,19,XIX. kerület,2024-05-15,rent,sorház,jó,3.5,104.7,375245,3584,47.452076,19.141295,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00039,19,XIX. kerület,2024-05-15,sale,garzon,felújítandó,1.0,34.9,26375500,755745,47.4481,19.134544,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00040,19,XIX. kerület,2024-05-15,rent,garzon,felújítandó,1.5,42.9,140498,3275,47.450031,19.151931,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00041,19,XIX. kerület,2024-06-15,sale,lakás,új építésű,3.0,57.8,57487764,994598,47.455095,19.143453,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00042,19,XIX. kerület,2024-06-15,rent,lakás,új építésű,3.5,64.5,316566,4908,47.44599,19.143946,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00043,19,XIX. kerület,2024-06-15,sale,családi ház,jó,5.5,157.0,125084883,796719,47.452557,19.147302,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00044,19,XIX. kerület,2024-06-15,rent,családi ház,jó,5.5,133.6,485903,3637,47.448577,19.150073,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00045,19,XIX. kerület,2024-06-15,sale,sorház,felújítandó,4.0,136.3,79441092,582840,47.442153,19.138171,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00046,19,XIX. kerület,2024-06-15,rent,sorház,felújítandó,4.5,83.1,231849,2790,47.454029,19.152201,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00047,19,XIX. kerület,2024-06-15,sale,garzon,új építésű,1.5,39.5,45610610,1154699,47.451719,19.150086,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00048,19,XIX. kerület,2024-06-15,rent,garzon,új építésű,1.5,29.8,157225,5276,47.450387,19.14948,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00049,20,XX. kerület,2024-01-15,sale,lakás,felújítandó,3.5,83.7,54291419,648643,47.439494,19.123352,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00050,20,XX. kerület,2024-01-15,rent,lakás,felújítandó,3.0,66.9,202975,3034,47.427909,19.130537,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00051,20,XX. kerület,2024-01-15,sale,családi ház,új építésű,4.5,125.6,107576526,856501,47.440567,19.128473,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00052,20,XX. kerület,2024-01-15,rent,családi ház,új építésű,5.5,152.5,621742,4077,47.428554,19.118352,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00053,20,XX. kerület,2024-01-15,sale,sorház,jó,3.5,109.9,74243494,675555,47.431571,19.128818,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00054,20,XX. kerület,2024-01-15,rent,sorház,jó,4.0,102.5,314060,3064,47.435287,19.119277,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00055,20,XX. kerület,2024-01-15,sale,garzon,felújítandó,1.5,38.2,27087735,709103,47.435999,19.115565,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00056,20,XX. kerület,2024-01-15,rent,garzon,felújítandó,1.0,39.6,129136,3261,47.430929,19.114999,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00057,20,XX. kerület,2024-02-15,sale,lakás,új építésű,2.5,64.3,60253537,937069,47.429364,19.122958,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00058,20,XX. kerület,2024-02-15,rent,lakás,új építésű,2.5,78.1,363243,4651,47.427216,19.114714,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00059,20,XX. kerület,2024-02-15,sale,családi ház,jó,4.5,163.5,114150795,698170,47.428667,19.11288,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00060,20,XX. kerület,2024-02-15,rent,családi ház,jó,4.5,166.8,575627,3451,47.43502,19.116521,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00061,20,XX. kerület,2024-02-15,sale,sorház,felújítandó,4.0,99.4,54075886,544023,47.433745,19.126391,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00062,20,XX. kerület,2024-02-15,rent,sorház,felújítandó,4.0,79.7,209691,2631,47.437977,19.121281,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00063,20,XX. kerület,2024-02-15,sale,garzon,új építésű,1.0,32.7,33602324,1027594,47.428151,19.119533,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00064,20,XX. kerület,2024-02-15,rent,garzon,új építésű,1.5,41.4,202073,4881,47.439613,19.129268,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00065,20,XX. kerület,2024-03-15,sale,lakás,jó,3.0,68.5,52234812,762552,47.428918,19.113032,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00066,20,XX. kerület,2024-03-15,rent,lakás,jó,3.5,55.8,224651,4026,47.438145,19.121826,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00067,20,XX. kerület,2024-03-15,sale,családi ház,felújítandó,5.5,179.8,100502986,558971,47.437873,19.113803,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00068,20,XX. kerület,2024-03-15,rent,családi ház,felújítandó,5.0,188.7,531190,2815,47.427661,19.115144,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00069,20,XX. kerület,2024-03-15,sale,sorház,új építésű,3.5,85.9,73365816,854084,47.428366,19.129819,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00070,20,XX. kerület,2024-03-15,rent,sorház,új építésű,4.5,112.3,450772,4014,47.437881,19.128151,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00071,20,XX. kerület,2024-03-15,sale,garzon,jó,1.5,25.0,23420050,936802,47.433764,19.117526,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00072,20,XX. kerület,2024-03-15,rent,garzon,jó,1.0,28.9,117478,4065,47.429135,19.11171,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00073,20,XX. kerület,2024-04-15,sale,lakás,felújítandó,3.5,68.0,44403456,652992,47.428041,19.112645,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00074,20,XX. kerület,2024-04-15,rent,lakás,felújítandó,3.5,78.0,239772,3074,47.432696,19.127469,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00075,20,XX. kerület,2024-04-15,sale,családi ház,új építésű,5.0,129.9,116931304,900164,47.42967,19.124051,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00076,20,XX. kerület,2024-04-15,rent,családi ház,új építésű,4.5,139.2,593270,4262,47.432662,19.12902,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00077,20,XX. kerület,2024-04-15,sale,sorház,jó,4.5,105.1,77482768,737229,47.433315,19.115963,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00078,20,XX. kerület,2024-04-15,rent,sorház,jó,4.0,128.7,438481,3407,47.428511,19.124429,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00079,20,XX. kerület,2024-04-15,sale,garzon,felújítandó,1.0,25.1,17017373,677983,47.438433,19.1244,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00080,20,XX. kerület,2024-04-15,rent,garzon,felújítandó,1.0,40.2,139655,3474,47.429383,19.125293,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00081,20,XX. kerület,2024-05-15,sale,lakás,új építésű,2.5,58.5,59684157,1020242,47.428222,19.125712,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00082,20,XX. kerület,2024-05-15,rent,lakás,új építésű,2.5,64.8,309679,4779,47.42666,19.117942,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00083,20,XX. kerület,2024-05-15,sale,családi ház,jó,5.0,118.3,89094214,753121,47.431344,19.117475,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00084,20,XX. kerület,2024-05-15,rent,családi ház,jó,4.5,111.6,389038,3486,47.438801,19.121912,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00085,20,XX. kerület,2024-05-15,sale,sorház,felújítandó,4.5,80.3,43081753,536510,47.434733,19.114716,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00086,20,XX. kerület,2024-05-15,rent,sorház,felújítandó,4.5,80.3,219701,2736,47.429164,19.121585,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00087,20,XX. kerület,2024-05-15,sale,garzon,új építésű,1.0,42.2,44852439,1062854,47.428464,19.11775,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00088,20,XX. kerület,2024-05-15,rent,garzon,új építésű,1.0,31.4,171915,5475,47.431309,19.11849,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00089,20,XX. kerület,2024-06-15,sale,lakás,jó,3.5,87.4,74773322,855530,47.440195,19.128992,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00090,20,XX. kerület,2024-06-15,rent,lakás,jó,3.5,88.0,359744,4088,47.438301,19.112058,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00091,20,XX. kerület,2024-06-15,sale,családi ház,felújítandó,5.5,143.3,86854273,606101,47.436168,19.124941,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00092,20,XX. kerület,2024-06-15,rent,családi ház,felújítandó,5.5,125.0,354000,2832,47.429266,19.111965,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00093,20,XX. kerület,2024-06-15,sale,sorház,új építésű,4.5,99.7,83560165,838116,47.433499,19.114655,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00094,20,XX. kerület,2024-06-15,rent,sorház,új építésű,4.0,138.6,580734,4190,47.437881,19.120215,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00095,20,XX. kerület,2024-06-15,sale,garzon,jó,1.5,41.1,35922715,874032,47.428712,19.116417,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00
+DEMO-00096,20,XX. kerület,2024-06-15,rent,garzon,jó,1.5,37.1,156339,4214,47.432244,19.114829,synthetic_demo_generator,True,True,2024-07-01T00:00:00+00:00

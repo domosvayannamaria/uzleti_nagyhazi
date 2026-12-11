@@ -1,0 +1,37 @@
+services:
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  pipeline:
+    build: .
+    command: ketkerulet all
+    environment:
+      # true + OPENAQ_API_KEY a .env-ben → élő OpenAQ v3; egyébként HungaroMet OLM 2024
+      OPENAQ_LIVE: ${OPENAQ_LIVE:-false}
+      OPENAQ_API_KEY: ${OPENAQ_API_KEY:-}
+      REDIS_URL: redis://redis:6379/0
+      GREENESTATE_DATA_DIR: /app/data
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      redis:
+        condition: service_healthy
+
+  dashboard:
+    build: .
+    environment:
+      REDIS_URL: redis://redis:6379/0
+      GREENESTATE_DATA_DIR: /app/data
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      pipeline:
+        condition: service_completed_successfully

@@ -1,0 +1,1788 @@
+{
+  "meta": {
+    "source": "synthetic OpenAQ-v3-shaped offline demo; not an OpenAQ observation",
+    "generated_at": "2024-07-01T00:00:00+00:00",
+    "is_demo": true,
+    "is_modelled": true
+  },
+  "stations": [
+    {
+      "station_id": "HU-BP-001",
+      "station_name": "Széna tér",
+      "latitude": 47.5072,
+      "longitude": 19.026
+    },
+    {
+      "station_id": "HU-BP-002",
+      "station_name": "Erzsébet tér",
+      "latitude": 47.4975,
+      "longitude": 19.0537
+    },
+    {
+      "station_id": "HU-BP-003",
+      "station_name": "Teleki tér",
+      "latitude": 47.4922,
+      "longitude": 19.0992
+    },
+    {
+      "station_id": "HU-BP-004",
+      "station_name": "Kőbánya",
+      "latitude": 47.4824,
+      "longitude": 19.1547
+    },
+    {
+      "station_id": "HU-BP-005",
+      "station_name": "Újpest",
+      "latitude": 47.5609,
+      "longitude": 19.0893
+    },
+    {
+      "station_id": "HU-BP-006",
+      "station_name": "Budatétény",
+      "latitude": 47.4078,
+      "longitude": 19.0101
+    },
+    {
+      "station_id": "HU-BP-007",
+      "station_name": "Pestszentlőrinc",
+      "latitude": 47.4304,
+      "longitude": 19.181
+    },
+    {
+      "station_id": "HU-BP-008",
+      "station_name": "Csepel",
+      "latitude": 47.421,
+      "longitude": 19.0701
+    }
+  ],
+  "measurements": [
+    {
+      "station_id": "HU-BP-001",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 17.41,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-001",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 27.56,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-001",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 30.62,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-001",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 35.99,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-001",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 15.99,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-001",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 26.24,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-001",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 29.02,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-001",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 37.95,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-001",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 13.84,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-001",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 23.91,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-001",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 28.27,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-001",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 41.92,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-001",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 13.36,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-001",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 22.14,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-001",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 26.32,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-001",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 41.98,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-001",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 14.78,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-001",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 25.59,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-001",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 27.44,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-001",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 39.58,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-001",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 18.17,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-001",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 27.72,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-001",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 29.94,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-001",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 37.13,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-002",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 19.45,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-002",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 28.2,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-002",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 31.94,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-002",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 39.6,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-002",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 17.65,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-002",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 27.2,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-002",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 31.09,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-002",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 40.36,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-002",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 15.18,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-002",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 25.82,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-002",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 30.17,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-002",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 42.59,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-002",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 16.67,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-002",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 24.43,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-002",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 28.44,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-002",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 43.04,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-002",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 16.75,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-002",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 26.81,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-002",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 31.23,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-002",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 41.17,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-002",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 19.14,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-002",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 29.14,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-002",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 31.63,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-002",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 39.02,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-003",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 21.62,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-003",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 31.85,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-003",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 33.74,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-003",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 40.71,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-003",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 17.95,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-003",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 28.04,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-003",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 31.52,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-003",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 42.49,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-003",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 17.44,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-003",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 26.81,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-003",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 31.14,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-003",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 44.65,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-003",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 16.33,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-003",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 25.91,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-003",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 30.32,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-003",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 45.01,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-003",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 19.77,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-003",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 27.62,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-003",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 32.51,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-003",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 41.35,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-003",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 20.5,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-003",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 31.56,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-003",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 32.58,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-003",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 41.12,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-004",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 23.56,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-004",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 31.55,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-004",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 35.76,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-004",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 41.97,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-004",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 20.54,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-004",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 30.37,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-004",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 32.85,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-004",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 44.24,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-004",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 18.93,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-004",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 29.18,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-004",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 31.51,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-004",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 46.25,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-004",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 20.01,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-004",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 28.71,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-004",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 33.05,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-004",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 47.3,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-004",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 20.13,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-004",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 29.5,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-004",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 34.24,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-004",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 44.48,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-004",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 22.42,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-004",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 32.99,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-004",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 33.9,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-004",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 43.21,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-005",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 25.14,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-005",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 34.43,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-005",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 37.37,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-005",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 44.75,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-005",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 22.82,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-005",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 32.73,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-005",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 36.27,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-005",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 45.34,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-005",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 21.78,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-005",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 30.95,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-005",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 34.6,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-005",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 48.85,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-005",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 21.63,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-005",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 28.82,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-005",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 34.69,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-005",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 47.71,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-005",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 22.67,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-005",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 32.28,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-005",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 34.45,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-005",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 44.69,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-005",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 24.38,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-005",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 35.17,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-005",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 35.21,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-005",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 43.24,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-006",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 26.56,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-006",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 35.71,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-006",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 39.05,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-006",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 46.34,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-006",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 24.24,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-006",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 34.48,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-006",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 37.75,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-006",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 48.2,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-006",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 23.59,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-006",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 32.12,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-006",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 35.67,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-006",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 48.4,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-006",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 23.27,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-006",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 32.57,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-006",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 36.63,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-006",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 50.29,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-006",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 24.07,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-006",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 34.55,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-006",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 36.42,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-006",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 46.58,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-006",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 25.63,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-006",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 35.75,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-006",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 38.44,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-006",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 45.84,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-007",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 27.95,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-007",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 37.86,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-007",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 39.6,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-007",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 46.06,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-007",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 26.83,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-007",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 35.92,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-007",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 38.1,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-007",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 49.63,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-007",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 22.91,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-007",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 32.23,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-007",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 38.08,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-007",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 51.57,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-007",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 24.58,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-007",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 32.49,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-007",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 37.83,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-007",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 50.79,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-007",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 26.2,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-007",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 36.06,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-007",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 38.29,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-007",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 50.1,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-007",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 28.38,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-007",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 37.69,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-007",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 39.06,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-007",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 46.48,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-008",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 30.38,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-008",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 38.81,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-008",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 42.19,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-008",
+      "measured_at": "2024-01-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 47.81,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-008",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 27.47,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-008",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 37.7,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-008",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 41.28,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-008",
+      "measured_at": "2024-02-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 50.84,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-008",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 26.96,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-008",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 34.34,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-008",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 38.33,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-008",
+      "measured_at": "2024-03-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 54.1,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-008",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 25.91,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-008",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 35.09,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-008",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 40.19,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-008",
+      "measured_at": "2024-04-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 52.37,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-008",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 27.92,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-008",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 37.85,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-008",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 40.17,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-008",
+      "measured_at": "2024-05-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 50.5,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-008",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "pm25",
+      "value": 29.64,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-008",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "pm10",
+      "value": 40.21,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-008",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "no2",
+      "value": 40.67,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    },
+    {
+      "station_id": "HU-BP-008",
+      "measured_at": "2024-06-15T12:00:00+00:00",
+      "pollutant": "o3",
+      "value": 49.56,
+      "unit": "µg/m³",
+      "is_demo": true,
+      "is_modelled": true
+    }
+  ]
+}

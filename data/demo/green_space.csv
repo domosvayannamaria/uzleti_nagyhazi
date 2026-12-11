@@ -1,0 +1,3 @@
+district_id,district_name,green_space_share_pct,source_name,is_demo,is_modelled
+19,XIX. kerület,33.2,synthetic_demo_green_space,True,True
+20,XX. kerület,52.9,synthetic_demo_green_space,True,True
